@@ -260,16 +260,13 @@ Understanding DSA through textbooks alone can be difficult. This project transfo
 
 ## 🚀 Future Enhancements
 
-- [ ] More Algorithms
-- [ ] Path Finding Visualizer
-- [ ] Graph Traversal
-- [ ] Dynamic Programming
-- [ ] Tree Animations
-- [ ] Dark / Light Theme
-- [ ] Speed Controls
-- [ ] Step Mode
-- [ ] Code Highlighting
-- [ ] Algorithm Complexity Comparison
+| | |
+|---|---|
+| 🧩 **More Algorithms** | 🗺 **Path Finding Visualizer** |
+| 🌐 **Graph Traversal** | 🧮 **Dynamic Programming** |
+| 🌳 **Tree Animations** | 🌗 **Dark / Light Theme** |
+| ⏱ **Speed Controls** | 👣 **Step Mode** |
+| 🖍 **Code Highlighting** | 📊 **Algorithm Complexity Comparison** |
 
 ---
 
